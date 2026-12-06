@@ -1,0 +1,47 @@
+## Interface: 120107
+## Title: Atlas The War Within
+## Notes: The War Within instance maps for Atlas
+## Title-deDE: Atlas The War Within
+## Notes-deDE: Instanzkarten für The War Within in Atlas
+## Title-esES: Atlas The War Within
+## Notes-esES: Mapas de instancias de The War Within para Atlas
+## Title-esMX: Atlas The War Within
+## Notes-esMX: Mapas de instancias de The War Within para Atlas
+## Title-frFR: Atlas The War Within
+## Notes-frFR: Cartes des instances de The War Within pour Atlas
+## Title-itIT: Atlas The War Within
+## Notes-itIT: Mappe delle istanze di The War Within per Atlas
+## Title-koKR: Atlas 내부 전쟁
+## Notes-koKR: Atlas용 내부 전쟁 던전 지도
+## Title-ptBR: Atlas The War Within
+## Notes-ptBR: Mapas das masmorras de The War Within para o Atlas
+## Title-ruRU: Atlas The War Within
+## Notes-ruRU: Карты подземелий The War Within для Atlas
+## Title-zhCN: Atlas 地心之战
+## Notes-zhCN: 为 Atlas 提供《地心之战》的副本地图
+## Title-zhTW: Atlas 地心之戰
+## Notes-zhTW: 為 Atlas 提供《地心之戰》的副本地圖
+## Author: arith, nanderson11
+## Version: @project-version@
+## IconTexture: Interface\WorldMap\WorldMap-Icon
+## RequiredDeps: Atlas
+## Category: Map
+## Category-deDE: Karte
+## Category-esES: Mapa
+## Category-esMX: Mapa
+## Category-frFR: Carte
+## Category-itIT: Mappa
+## Category-koKR: 지도
+## Category-ptBR: Mapa
+## Category-ruRU: Карта
+## Category-zhCN: 地图
+## Category-zhTW: 地圖
+## X-Category: Map & Minimap
+## X-Date: @project-date-iso@
+## X-License: GPLv2
+## X-Website: https://www.curseforge.com/wow/addons/atlas-the-war-within
+## X-Curse-Project-ID: 1856533
+
+Locale\Locales.xml
+Core\Core.lua
+Core\Data.lua

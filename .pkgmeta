@@ -1,0 +1,15 @@
+package-as: Atlas_TheWarWithin
+
+manual-changelog:
+    filename: Docs/ChangeLog.md
+    markup-type: markdown
+
+enable-nolib-creation: no
+
+# configs for WowInterface
+wowi-archive-previous: yes
+wowi-create-changelog: no
+
+ignore:
+    - Images/PSD
+    - Docs/CurseForge-Project.md
